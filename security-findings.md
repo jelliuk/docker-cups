@@ -30,17 +30,17 @@ for a future build to resolve.
 <!-- SECTION:DEVELOPMENT:END -->
 
 <!-- SECTION:PRODUCTION:START -->
-<!-- FINDINGS-HASH:PRODUCTION:e3b802f85b3e18c341ff5745fbfc10a1055ab9036c4d717bf51844abf2336684 -->
+<!-- FINDINGS-HASH:PRODUCTION:7fa9a2fe7a7287648d8960ed008e0f8551c64a8600f52bc37aed62bf9b19baca -->
 ## Production branch (master)
 
 | Field | Value |
 |---|---|
 | Branch | `master` |
-| Workflow run | [47484760755](https://github.com/jelliuk/docker-cups/actions/runs/47484760755) |
-| Commit | `a5cc005e8dc3d3d5cbd4233f95aea29b1025cb84` |
-| Scanned | 2026-12-05 05:38 UTC |
+| Workflow run | [48266329747](https://github.com/jelliuk/docker-cups/actions/runs/48266329747) |
+| Commit | `17c36cc94a301c1b1e7a97dded692d6da9af35ce` |
+| Scanned | 2026-12-09 09:02 UTC |
 | Severity scope | CRITICAL, HIGH (fixable only) |
-| Findings count | 45 |
+| Findings count | 47 |
 
 | CVE | Package | Installed | Fixed | Severity |
 |---|---|---|---|---|
@@ -53,6 +53,8 @@ for a future build to resolve.
 | CVE-2026-53612 | libblkid1 | 2.41-5 | 2.41.5-0+deb13u1 | HIGH |
 | CVE-2026-53613 | libblkid1 | 2.41-5 | 2.41.5-0+deb13u1 | HIGH |
 | CVE-2026-53614 | libblkid1 | 2.41-5 | 2.41.5-0+deb13u1 | HIGH |
+| CVE-2026-136270 | libc-bin | 2.41-12+deb13u3 | 2.41-12+deb13u6 | HIGH |
+| CVE-2026-136270 | libc6 | 2.41-12+deb13u3 | 2.41-12+deb13u6 | HIGH |
 | CVE-2026-53612 | liblastlog2-2 | 2.41-5 | 2.41.5-0+deb13u1 | HIGH |
 | CVE-2026-53613 | liblastlog2-2 | 2.41-5 | 2.41.5-0+deb13u1 | HIGH |
 | CVE-2026-53614 | liblastlog2-2 | 2.41-5 | 2.41.5-0+deb13u1 | HIGH |
