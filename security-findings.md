@@ -10,23 +10,25 @@ are available upstream at build time, and anything outstanding is tracked here
 for a future build to resolve.
 
 <!-- SECTION:DEVELOPMENT:START -->
-<!-- FINDINGS-HASH:DEVELOPMENT:c0744bc3c1e7500f0b50b34f95a7c94f6cce38942390e579e55fe9f0da1fb8e6 -->
+<!-- FINDINGS-HASH:DEVELOPMENT:245932b176750fbce949f768dd743ec947a96f85a9277dbc742ddc1ddb32310b -->
 ## Development branch
 
 | Field | Value |
 |---|---|
 | Branch | `development` |
-| Workflow run | [48265888121](https://github.com/jelliuk/docker-cups/actions/runs/48265888121) |
-| Commit | `344442808d3e4318b34104098c7ea12badbb1ced` |
-| Scanned | 2026-12-09 08:59 UTC |
+| Workflow run | [49973797870](https://github.com/jelliuk/docker-cups/actions/runs/49973797870) |
+| Commit | `bd74ef6080578aeeb3d1c5b84156361682775946` |
+| Scanned | 2026-12-17 04:14 UTC |
 | Severity scope | CRITICAL, HIGH (fixable only) |
-| Findings count | 3 |
+| Findings count | 5 |
 
 | CVE | Package | Installed | Fixed | Severity |
 |---|---|---|---|---|
 | CVE-2026-136270 | libc-bin | 2.41-12+deb13u5 | 2.41-12+deb13u6 | HIGH |
 | CVE-2026-136270 | libc6 | 2.41-12+deb13u5 | 2.41-12+deb13u6 | HIGH |
 | CVE-2026-124851 | libzstd1 | 1.5.7+dfsg-1 | 1.5.7+dfsg-1+deb13u1 | HIGH |
+| CVE-2026-150246 | login.defs | 1:4.17.4-2 | 1:4.17.5-0+deb13u1 | HIGH |
+| CVE-2026-150246 | passwd | 1:4.17.4-2 | 1:4.17.5-0+deb13u1 | HIGH |
 <!-- SECTION:DEVELOPMENT:END -->
 
 <!-- SECTION:PRODUCTION:START -->
