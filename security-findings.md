@@ -32,17 +32,17 @@ for a future build to resolve.
 <!-- SECTION:DEVELOPMENT:END -->
 
 <!-- SECTION:PRODUCTION:START -->
-<!-- FINDINGS-HASH:PRODUCTION:7fa9a2fe7a7287648d8960ed008e0f8551c64a8600f52bc37aed62bf9b19baca -->
+<!-- FINDINGS-HASH:PRODUCTION:62ec779ffd1e99423182f556eed51c1714b6109ef688699690b5a1eb0b0db49d -->
 ## Production branch (master)
 
 | Field | Value |
 |---|---|
 | Branch | `master` |
-| Workflow run | [48266329747](https://github.com/jelliuk/docker-cups/actions/runs/48266329747) |
-| Commit | `17c36cc94a301c1b1e7a97dded692d6da9af35ce` |
-| Scanned | 2026-12-09 09:02 UTC |
+| Workflow run | [49974125901](https://github.com/jelliuk/docker-cups/actions/runs/49974125901) |
+| Commit | `4005e9fd2b0eadcce5404548ab8363dedd66f2c7` |
+| Scanned | 2026-12-17 04:16 UTC |
 | Severity scope | CRITICAL, HIGH (fixable only) |
-| Findings count | 47 |
+| Findings count | 49 |
 
 | CVE | Package | Installed | Fixed | Severity |
 |---|---|---|---|---|
@@ -79,9 +79,11 @@ for a future build to resolve.
 | CVE-2026-53612 | login | 1:4.16.0-2+really2.41-5 | 2.41.5-0+deb13u1 | HIGH |
 | CVE-2026-53613 | login | 1:4.16.0-2+really2.41-5 | 2.41.5-0+deb13u1 | HIGH |
 | CVE-2026-53614 | login | 1:4.16.0-2+really2.41-5 | 2.41.5-0+deb13u1 | HIGH |
+| CVE-2026-150246 | login.defs | 1:4.17.4-2 | 1:4.17.5-0+deb13u1 | HIGH |
 | CVE-2026-53612 | mount | 2.41-5 | 2.41.5-0+deb13u1 | HIGH |
 | CVE-2026-53613 | mount | 2.41-5 | 2.41.5-0+deb13u1 | HIGH |
 | CVE-2026-53614 | mount | 2.41-5 | 2.41.5-0+deb13u1 | HIGH |
+| CVE-2026-150246 | passwd | 1:4.17.4-2 | 1:4.17.5-0+deb13u1 | HIGH |
 | CVE-2026-13221 | perl-base | 5.40.1-6 | 5.40.1-6+deb13u1 | CRITICAL |
 | CVE-2026-42496 | perl-base | 5.40.1-6 | 5.40.1-6+deb13u1 | CRITICAL |
 | CVE-2026-8376 | perl-base | 5.40.1-6 | 5.40.1-6+deb13u1 | CRITICAL |
