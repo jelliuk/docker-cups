@@ -32,17 +32,17 @@ for a future build to resolve.
 <!-- SECTION:DEVELOPMENT:END -->
 
 <!-- SECTION:PRODUCTION:START -->
-<!-- FINDINGS-HASH:PRODUCTION:62ec779ffd1e99423182f556eed51c1714b6109ef688699690b5a1eb0b0db49d -->
+<!-- FINDINGS-HASH:PRODUCTION:c7ed8013f5a8a4c267d815fce3980dc94a811f18432457ffb830efc12ff68f99 -->
 ## Production branch (master)
 
 | Field | Value |
 |---|---|
 | Branch | `master` |
-| Workflow run | [49974125901](https://github.com/jelliuk/docker-cups/actions/runs/49974125901) |
-| Commit | `4005e9fd2b0eadcce5404548ab8363dedd66f2c7` |
-| Scanned | 2026-12-17 04:16 UTC |
+| Workflow run | [50218277651](https://github.com/jelliuk/docker-cups/actions/runs/50218277651) |
+| Commit | `c9b4bd11184836a33678a4bb948ced0262b3bba8` |
+| Scanned | 2026-12-18 03:37 UTC |
 | Severity scope | CRITICAL, HIGH (fixable only) |
-| Findings count | 49 |
+| Findings count | 48 |
 
 | CVE | Package | Installed | Fixed | Severity |
 |---|---|---|---|---|
@@ -90,7 +90,6 @@ for a future build to resolve.
 | CVE-2026-42497 | perl-base | 5.40.1-6 | 5.40.1-6+deb13u1 | HIGH |
 | CVE-2026-48962 | perl-base | 5.40.1-6 | 5.40.1-6+deb13u1 | HIGH |
 | CVE-2026-57432 | perl-base | 5.40.1-6 | 5.40.1-6+deb13u1 | HIGH |
-| CVE-2026-57433 | perl-base | 5.40.1-6 | 5.40.1-6+deb13u1 | HIGH |
 | CVE-2026-53612 | util-linux | 2.41-5 | 2.41.5-0+deb13u1 | HIGH |
 | CVE-2026-53613 | util-linux | 2.41-5 | 2.41.5-0+deb13u1 | HIGH |
 | CVE-2026-53614 | util-linux | 2.41-5 | 2.41.5-0+deb13u1 | HIGH |
